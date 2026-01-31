@@ -1,0 +1,81 @@
+.source-filter-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+  margin: 20px auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.source-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 14px;
+  scroll-behavior: smooth;
+  padding: 8px;
+  scrollbar-width: none;
+}
+
+.source-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===== Source Buttons ===== */
+.source-btn {
+  background: #fff;
+  border: 3px solid #b30000;
+  color: #b30000;
+  border-radius: 40px;
+  padding: 12px 32px;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.source-btn:hover {
+  background-color: #b30000;
+  color: #fff;
+}
+
+.source-btn.active {
+  background-color: #b30000;
+  color: #fff;
+}
+
+/* ===== Circular Arrow Buttons ===== */
+.arrow-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #b30000;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  color: #fff;
+}
+
+.arrow-btn:hover {
+  background-color: #9a0000;
+  transform: scale(1.05);
+}
+
+.arrow-symbol {
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 0;
+}
+
+.arrow-btn.left {
+  margin-right: 12px;
+}
+
+.arrow-btn.right {
+  margin-left: 12px;
+}

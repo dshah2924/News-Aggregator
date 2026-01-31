@@ -1,0 +1,221 @@
+body {
+  background-color: #ffffff;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* TOP STORIES HEADER */
+
+
+.section-title-tag {
+  background: #b11217;
+  color: white;
+  padding: 10px 25px;
+  font-size: 24px;
+  font-weight: 800;
+  font-style: italic;
+  text-transform: uppercase;
+  clip-path: polygon(0% 0%, 100% 0%, 90% 100%, 0% 100%); /* Creates the slanted edge */
+}
+
+
+/* SOURCE FILTER BAR */
+.filter-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.source-bar {
+  display: flex;
+  gap: 15px;
+  overflow-x: hidden; /* Controlled by arrows */
+  scroll-behavior: smooth;
+  padding: 5px;
+}
+
+.source-bar button {
+  padding: 8px 25px;
+  border-radius: 50px;
+  border: 2px solid #b11217;
+  background: white;
+  color: #b11217;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.source-bar button.active {
+  background: #b11217;
+  color: white;
+}
+
+/* NAV ARROWS */
+.nav-arrow {
+  background: #b11217;
+  color: white;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* NEWS DISPLAY AREA */
+.news-display-area {
+  display: flex;
+  justify-content: center;
+}
+
+
+
+/* Ensure the Channel Buttons look like Pills */
+.source-bar {
+  display: flex;
+  gap: 12px;
+  overflow-x: hidden; /* Hide scrollbar for the "pills" */
+  padding: 10px 5px;
+  flex: 1;
+}
+
+.source-bar button {
+  padding: 10px 24px;
+  border-radius: 30px; /* Round pill shape */
+  border: 2px solid #b11217;
+  background: white;
+  color: #b11217;
+  font-weight: 800;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.source-bar button.active {
+  background: #b11217;
+  color: white;
+  box-shadow: 0 4px 8px rgba(177, 18, 23, 0.3);
+}
+
+/* Nav arrows for channels */
+.nav-arrow {
+  background: #b11217;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Side Arrows for News Card */
+.main-slider-area {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.big-side-arrow {
+  background: #b11217;
+  color: white;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 28px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.big-side-arrow:hover {
+  background: #000; 
+}
+/* Layout for title and search */
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+
+
+/* Ensure the section header remains a flex container */
+
+
+.no-results-message {
+  padding: 60px;
+  text-align: center;
+  color: #777;
+  font-size: 18px;
+  font-style: italic;
+}
+.section-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Space between tag and search */
+}
+
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.header-search-input {
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px 10px 6px 30px;
+  font-size: 13px;
+  width: 150px;
+  transition: width 0.3s ease;
+}
+
+.header-search-input:focus {
+  width: 250px; /* Grows when searching */
+  background: #fff;
+  border-color: #c00; /* Matches your red theme */
+}
+
+.search-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 12px;
+  color: #888;
+}
+
+.section-line {
+  flex-grow: 1;
+  height: 2px;
+  background-color: #eee;
+  margin-left: 15px;
+}
